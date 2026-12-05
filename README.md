@@ -1,16 +1,19 @@
-# Montarx
+# Bryan, Montarx
 
-I'm Bryan, a solo Linux developer at [Montarx](https://montarx.com). I build local-first, privacy-respecting apps with Grok, using Grok Build and Grok Bot.
+I am a solo Linux developer. I build **local-first, privacy-respecting AI apps** with [Grok Build](https://grok.com) and Grok Bot: software that runs on your machine, keeps your writing and your table there, and does not need an account to start.
+
+---
 
 ## Tableforge
 
-**A local, offline-first AI Dungeon Master and tabletop app for D&D 5e.**
+**A local, offline-first AI Dungeon Master for D&D 5e — the rules engine owns the numbers, not the model.**
 
-One person hosts the table on their own computer. A local language model narrates as the Dungeon Master, while a rules engine owns the numbers: dice, hit points, initiative, and inventory. Friends join from a phone or a browser. Nothing has to leave the machine.
+Host the table on one Linux computer. A local language model narrates and plays NPCs; a rules engine decides every attack, save, and hit point. Friends join from a phone or a browser. Nothing has to leave the machine.
 
-- A local LLM through Ollama calls tools for rules, spells, and monsters instead of guessing, and a rules engine decides every number
-- Battle maps on a 5-foot grid, server-authoritative 3D dice, phone character sheets, and a different voice per NPC
-- Campaigns lock to the SRD 5.1 or SRD 5.2.1 rules, and the app ships as a Linux AppImage
+- The DM calls tools for spells and monsters instead of guessing, and cites the SRD sections it used
+- Battle maps, fog of war, server-authoritative 3D dice, and a different voice for each NPC
+- Long-session memory with a canon ledger, plus a referee for freeform actions
+- Campaigns lock to SRD 5.1 or SRD 5.2.1, and the app ships as a Linux AppImage
 
 [Source](https://github.com/MontarxDev/tableforge-public)
 
@@ -18,13 +21,14 @@ One person hosts the table on their own computer. A local language model narrate
 
 ## DreamCatcher
 
-**A local AI writing app for Linux, shipped as an AppImage and a .deb.**
+**A local AI writing desk for Linux. The manuscript changes only when you apply a suggestion.**
 
-A novelist stays in the manuscript. AI suggestions land in History and change the chapter only when they are applied. It runs offline with Ollama first; Grok is optional for text and Visualize images.
+Write offline with Ollama. Optional Grok for prose and Visualize images. Suggestions land in History; they never silently rewrite the open chapter.
 
-- Story Bible, Analyze Story, Continuity Coach, and a world map — proposals are reviewed before they apply
-- Project export as a plain `.zip` (API keys are never included); import manuscripts from `.txt`, `.md`, `.docx`, `.pdf`, and `.rtf`
+- Story Bible, Analyze Story, Continuity Coach, and a world map — reviewed before they apply
+- Project export as a plain `.zip` (API keys are never included)
 - Local voice dictation with Whisper
+- Shipped as an AppImage and a `.deb`
 
 [Source](https://github.com/MontarxDev/dreamcatcher-public) · [Linux downloads](https://github.com/MontarxDev/DreamCatcher-releases)
 
@@ -32,12 +36,13 @@ A novelist stays in the manuscript. AI suggestions land in History and change th
 
 ## Wingman
 
-**A private, self-hosted AI assistant server for a team of about 10 to 50 people.**
+**A private AI assistant server for a team of about 10 to 50 people, installed on a machine you control.**
 
-Models run on the machine you install it on. People sign in with Microsoft Entra ID or on-premises Active Directory. A shared folder for each directory group is searchable only by that group.
+Models run on that computer. People sign in with Microsoft Entra ID or on-premises Active Directory. A shared folder for each directory group is searchable only by that group.
 
-- Open WebUI with Ollama or optional vLLM, Docling for office documents, and group-gated knowledge
+- Open WebUI with Ollama or optional vLLM, plus Docling for office documents
 - MFA, an audit log, and an admin console — the web page itself has no shell and no Docker socket
+- Knowledge sources stay group-gated; credentials are encrypted
 - Packaged as a `.deb` for Ubuntu 24.04
 
 [Source](https://github.com/MontarxDev/wingman) · [Installer](https://github.com/MontarxDev/wingman-download)
@@ -50,9 +55,19 @@ Models run on the machine you install it on. People sign in with Microsoft Entra
 
 Spell words to defeat papercraft foes across 100 levels and 10 worlds.
 
+---
+
+## How I build with Grok
+
+Grok Bot is my coordinator. It breaks work into tasks, runs coding agents on the repos, and sends Linux builds through testers and reviewers before anything is merged. I ship AppImages and `.deb` packages. Tableforge's portraits, monster art, and scene backdrops are generated with Grok Imagine.
+
+## What I'd build next with Grok
+
+Keep tightening Tableforge's live table — memory, rules trust, and maps — as we play it. Deepen DreamCatcher's Story Bible (including series-shared bible) and manuscript export. Keep Wingman straightforward to install and operate on a small team's own server.
+
 ## Stack
 
-TypeScript and React in the desktop and web apps, Rust (Tauri) in DreamCatcher, and Python and Docker in Wingman. Local models through Ollama. Linux first: AppImages, `.deb` packages, and a browser game.
+TypeScript and React in the desktop and web apps, Rust (Tauri) in DreamCatcher, Python and Docker in Wingman. Local models through Ollama. Linux first.
 
 Built with Grok.
 
