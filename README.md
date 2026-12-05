@@ -28,7 +28,7 @@ A novelist stays in the manuscript. AI suggestions land in History and change th
 
 [Source](https://github.com/MontarxDev/dreamcatcher-public) · [Linux downloads](https://github.com/MontarxDev/DreamCatcher-releases)
 
-[![The DreamCatcher editor: manuscript, Story Bible, and History](https://raw.githubusercontent.com/MontarxDev/dreamcatcher-public/main/docs/guide/img/editor.png)](https://github.com/MontarxDev/dreamcatcher-public)
+[![Projects on the DreamCatcher home screen](https://raw.githubusercontent.com/MontarxDev/dreamcatcher-public/main/docs/guide/img/home.png)](https://github.com/MontarxDev/dreamcatcher-public)
 
 ## Wingman
 
